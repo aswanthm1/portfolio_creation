@@ -1,0 +1,6 @@
+function increment(type) {
+    let countId = type + '-count';
+    let countElem = document.getElementById(countId);
+    let value = parseInt(countElem.textContent);
+    countElem.textContent = value + 1;
+}

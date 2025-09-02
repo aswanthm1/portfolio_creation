@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Dashboard Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="sidebar">
+        <h2>My Portfolio</h2>
+        <ul>
+            <li class="active">Dashboard</li>
+            <li>Projects</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </div>
+    <div class="main">
+        <header>
+            <h1>Interactive Dashboard</h1>
+        </header>
+        <section class="cards">
+            <div class="card" id="views">
+                <h3>Views</h3>
+                <p id="views-count">1200</p>
+                <button onclick="increment('views')">+ Increase</button>
+            </div>
+            <div class="card" id="likes">
+                <h3>Likes</h3>
+                <p id="likes-count">340</p>
+                <button onclick="increment('likes')">+ Increase</button>
+            </div>
+            <div class="card" id="comments">
+                <h3>Comments</h3>
+                <p id="comments-count">87</p>
+                <button onclick="increment('comments')">+ Increase</button>
+            </div>
+        </section>
+        <section class="projects">
+            <h2>Featured Projects</h2>
+            <div class="project-list">
+                <div class="project-card">
+                    <h4>Data Visualizer</h4>
+                    <p>Interactive charts and graphs for analytics.</p>
+                </div>
+                <div class="project-card">
+                    <h4>Portfolio Website</h4>
+                    <p>Personal branding and interactive resume.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
